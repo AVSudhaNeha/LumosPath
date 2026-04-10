@@ -19,7 +19,7 @@ export default function SOS({ navigate }) {
         const { latitude, longitude } = pos.coords;
 
         try {
-          const res = await fetch("http://localhost:4000/send-sos", {
+          const res = await fetch("/api/sos", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({

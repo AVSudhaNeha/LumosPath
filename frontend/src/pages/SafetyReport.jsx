@@ -15,7 +15,7 @@ export default function SafetyReport({ navigate }) {
 
   useEffect(() => {
     // Try backend — if fails, load mock data
-    fetch("http://localhost:4000/safety")
+    fetch("/api/safety-report")
       .then((res) => res.json())
       .then((d) => setData(d))
       .catch(() => setData(MOCK_DATA));

@@ -5,7 +5,7 @@ export default function RouteCompare({ navigate }) {
 
   // Fetch route suggestions from your backend
   useEffect(() => {
-    fetch("http://localhost:4000/routes")
+    fetch("/api/routes")
       .then((res) => res.json())
       .then((data) => setRoutes(data.routes || []));
   }, []);
